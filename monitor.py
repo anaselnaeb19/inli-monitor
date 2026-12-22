@@ -39,7 +39,7 @@ DEPARTMENTS = {
     "95": ("Val-d'Oise", "val-d-oise-departement_d:95"),
 }
 
-MAX_PRICE_EUR = 1000  # aucune notification si le prix (cc) depasse ce montant
+MAX_PRICE_EUR = 900  # aucune notification si le prix (cc) depasse ce montant
 
 MAX_PAGES_PER_DEPARTMENT = 15
 REQUEST_TIMEOUT = 20

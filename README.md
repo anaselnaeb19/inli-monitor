@@ -81,7 +81,7 @@ ouvrez sa page de recherche sur inli.fr et copiez la fin de l'URL (apres `/locat
 
 ## Modifier le prix maximum
 
-Constante `MAX_PRICE_EUR` en haut de `monitor.py` (1000 € par defaut). Aucune notification n'est envoyee
+Constante `MAX_PRICE_EUR` en haut de `monitor.py` (actuellement 900 €). Aucune notification n'est envoyee
 au-dessus de ce prix, mais l'annonce reste enregistree normalement.
 
 ## Modifier la destination du calcul de trajet
