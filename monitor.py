@@ -44,9 +44,10 @@ MAX_PAGES_PER_DEPARTMENT = 15
 REQUEST_TIMEOUT = 20
 REQUEST_DELAY_SECONDS = 1.5
 
-# Destination pour le calcul de trajet : 2 Rue du Chemin des Femmes, 91300 Massy (Massy-Palaiseau)
-DEST_LON = 2.265859
-DEST_LAT = 48.727088
+# Destination pour le calcul de trajet : 69 Boulevard Haussmann, 75008 Paris
+DEST_LABEL = "69 Bd Haussmann"
+DEST_LON = 2.324846
+DEST_LAT = 48.87392
 
 GEOCODE_URL = "https://api-adresse.data.gouv.fr/search/"
 PRIM_JOURNEYS_URL = "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/journeys"
@@ -161,6 +162,16 @@ def geocode(query: str) -> tuple[float, float] | None:
         return None
 
 
+def format_duration(minutes: int) -> str:
+    """45 -> '45 min', 60 -> '1 h', 75 -> '1 h 15 min'."""
+    hours, mins = divmod(minutes, 60)
+    if hours == 0:
+        return f"{mins} min"
+    if mins == 0:
+        return f"{hours} h"
+    return f"{hours} h {mins:02d} min"
+
+
 def summarize_journey(journey: dict) -> str:
     total_min = round(journey.get("duration", 0) / 60)
     steps = []
@@ -169,15 +180,15 @@ def summarize_journey(journey: dict) -> str:
         if duration_min <= 0:
             continue
         if section.get("type") == "street_network" and section.get("mode") == "walking":
-            steps.append(f"🚶 {duration_min} min")
+            steps.append(f"🚶 {format_duration(duration_min)}")
         elif section.get("type") == "public_transport":
             info = section.get("display_informations", {})
             label = f"{info.get('commercial_mode', 'Transport')} {info.get('code', '')}".strip()
-            steps.append(f"🚉 {label} ({duration_min} min)")
+            steps.append(f"🚉 {label} ({format_duration(duration_min)})")
 
     if not steps:
-        return f"~{total_min} min"
-    return " → ".join(steps) + f" (~{total_min} min au total)"
+        return f"~{format_duration(total_min)}"
+    return " → ".join(steps) + f"\n⏱️ Total : ~{format_duration(total_min)}"
 
 
 def get_transit_summary(origin_lon: float, origin_lat: float) -> str | None:
@@ -258,7 +269,7 @@ def format_listing_message(dept_name: str, ref: str, info: dict, transit_summary
         f"💶 {info['price']}",
     ]
     if transit_summary:
-        lines.append(f"🚆 Vers Massy-Palaiseau : {transit_summary}")
+        lines.append(f"🚆 Vers {DEST_LABEL} : {transit_summary}")
     lines.append(info["url"])
     return "\n".join(lines)
 

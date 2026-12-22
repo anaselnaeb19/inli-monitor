@@ -43,10 +43,10 @@ un PC allume.
    git push -u origin main
    ```
 
-### 3. (Optionnel) Cle API pour le temps de trajet vers Massy-Palaiseau
+### 3. (Optionnel) Cle API pour le temps de trajet vers la destination
 
 Chaque notification peut inclure le temps de trajet en transport (marche + RER + bus) entre l'annonce
-et Massy-Palaiseau (2 Rue du Chemin des Femmes). Ca utilise l'API officielle et gratuite d'Ile-de-France
+et la destination (69 Boulevard Haussmann, 75008 Paris). Ca utilise l'API officielle et gratuite d'Ile-de-France
 Mobilites :
 
 1. Creez un compte gratuit sur [prim.iledefrance-mobilites.fr](https://prim.iledefrance-mobilites.fr/).
@@ -86,8 +86,8 @@ au-dessus de ce prix, mais l'annonce reste enregistree normalement.
 
 ## Modifier la destination du calcul de trajet
 
-Constantes `DEST_LON` / `DEST_LAT` en haut de `monitor.py` (actuellement Massy-Palaiseau, 2 Rue du Chemin
-des Femmes). Pour changer de destination, geocodez la nouvelle adresse via
+Constantes `DEST_LON` / `DEST_LAT` en haut de `monitor.py` (actuellement 69 Boulevard Haussmann, 75008 Paris)
+et `DEST_LABEL` (texte affiche). Pour changer de destination, geocodez la nouvelle adresse via
 `https://api-adresse.data.gouv.fr/search/?q=votre+adresse` et copiez les coordonnees `coordinates`
 (`[longitude, latitude]`) du resultat.
 
