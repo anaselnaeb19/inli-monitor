@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -54,4 +54,27 @@ jobs:
             sleep 3
           done
           echo "Echec du push apres plusieurs tentatives."
+          exit 1
+
+      # GitHub desactive les workflows planifies apres 60 jours sans commit.
+      # Si aucun commit depuis 30 jours (aucune nouvelle annonce), on pousse un commit vide.
+      - name: Keep-alive
+        run: |
+          git config user.name "inli-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch origin main
+          last=$(git log -1 --format=%ct origin/main)
+          age_days=$(( ( $(date +%s) - last ) / 86400 ))
+          echo "Dernier commit il y a $age_days jour(s)."
+          if [ "$age_days" -lt 30 ]; then
+            exit 0
+          fi
+          git reset --soft origin/main
+          git commit --allow-empty -m "Keep-alive (evite la desactivation du workflow planifie)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git fetch origin main && git reset --soft origin/main
+            git commit --allow-empty -m "Keep-alive (evite la desactivation du workflow planifie)"
+            sleep 3
+          done
           exit 1

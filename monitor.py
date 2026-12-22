@@ -6,6 +6,7 @@ import os
 import re
 import sys
 import time
+import traceback
 from pathlib import Path
 
 import requests
@@ -248,16 +249,20 @@ def send_telegram_message(text: str) -> None:
         print(text)
         return
 
-    resp = requests.post(
-        f"https://api.telegram.org/bot{token}/sendMessage",
-        json={
-            "chat_id": chat_id,
-            "text": text,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": False,
-        },
-        timeout=REQUEST_TIMEOUT,
-    )
+    try:
+        resp = requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            json={
+                "chat_id": chat_id,
+                "text": text,
+                "parse_mode": "HTML",
+                "disable_web_page_preview": False,
+            },
+            timeout=REQUEST_TIMEOUT,
+        )
+    except requests.RequestException as exc:
+        print(f"  [erreur] envoi Telegram echoue: {exc}", file=sys.stderr)
+        return
     if not resp.ok:
         print(f"  [erreur] envoi Telegram echoue: {resp.status_code} {resp.text}", file=sys.stderr)
 
@@ -296,7 +301,12 @@ def main() -> None:
                 if price is not None and price > MAX_PRICE_EUR:
                     print(f"  ignoree (prix {price} € > {MAX_PRICE_EUR} €) : {ref}")
                     continue
-                transit_summary = get_transit_summary_for_listing(info)
+                try:
+                    transit_summary = get_transit_summary_for_listing(info)
+                except Exception:  # un trajet en erreur ne doit pas bloquer la notification
+                    print(f"  [avertissement] calcul du trajet en erreur pour {ref}:", file=sys.stderr)
+                    traceback.print_exc()
+                    transit_summary = None
                 send_telegram_message(format_listing_message(dept_name, ref, info, transit_summary))
                 total_new += 1
                 time.sleep(0.5)
