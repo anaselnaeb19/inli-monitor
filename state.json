@@ -35,6 +35,13 @@
       "surface": "81.62 m²",
       "url": "https://www.inli.fr/location-appartement-paris-75020/PRV-255966"
     },
+    "PRV-276320": {
+      "city": "Paris 19ème",
+      "price": "1 474 €",
+      "rooms": "3 pièces",
+      "surface": "56 m²",
+      "url": "https://www.inli.fr/location-appartement-paris-75019/PRV-276320"
+    },
     "PRV-311353": {
       "city": "Paris 18ème",
       "price": "2 463 €",
@@ -144,33 +151,12 @@
       "surface": "66.3 m²",
       "url": "https://www.inli.fr/location-appartement-viroflay-78220/PRV-340906"
     },
-    "PRV-347861": {
-      "city": "Trappes",
-      "price": "778 €",
-      "rooms": "2 pièces",
-      "surface": "42.1 m²",
-      "url": "https://www.inli.fr/location-appartement-trappes-78190/PRV-347861"
-    },
-    "PRV-387679": {
-      "city": "St Germain En Laye",
-      "price": "874 €",
+    "PRV-348716": {
+      "city": "Bougival",
+      "price": "999 €",
       "rooms": "Studio",
-      "surface": "29.15 m²",
-      "url": "https://www.inli.fr/location-appartement-st-germain-en-laye-78100/PRV-387679"
-    },
-    "PRV-387685": {
-      "city": "St Germain En Laye",
-      "price": "956 €",
-      "rooms": "Studio",
-      "surface": "28.25 m²",
-      "url": "https://www.inli.fr/location-appartement-st-germain-en-laye-78100/PRV-387685"
-    },
-    "PRV-387686": {
-      "city": "St Germain En Laye",
-      "price": "704 €",
-      "rooms": "Studio",
-      "surface": "25.65 m²",
-      "url": "https://www.inli.fr/location-appartement-st-germain-en-laye-78100/PRV-387686"
+      "surface": "46.84 m²",
+      "url": "https://www.inli.fr/location-appartement-bougival-78380/PRV-348716"
     },
     "PRV-387687": {
       "city": "St Germain En Laye",
@@ -209,13 +195,6 @@
     }
   },
   "91": {
-    "PRV-313569": {
-      "city": "Athis Mons",
-      "price": "1 092 €",
-      "rooms": "3 pièces",
-      "surface": "67.3 m²",
-      "url": "https://www.inli.fr/location-appartement-athis-mons-91200/PRV-313569"
-    },
     "PRV-334865": {
       "city": "Orsay",
       "price": "980 €",
@@ -264,13 +243,6 @@
       "rooms": "3 pièces",
       "surface": "74.3 m²",
       "url": "https://www.inli.fr/location-appartement-savigny-sur-orge-91600/PRV-349468"
-    },
-    "x3F-4078-1104L": {
-      "city": "Etampes",
-      "price": "666 €",
-      "rooms": "2 pièces",
-      "surface": "42.08 m²",
-      "url": "https://www.inli.fr/location-appartement-etampes-91150/x3F-4078-1104L"
     },
     "x3F-G901-2121L": {
       "city": "Crosne",
@@ -336,6 +308,13 @@
       "rooms": "4 pièces",
       "surface": "84 m²",
       "url": "https://www.inli.fr/location-appartement-chatenay-malabry-92290/441-4243-8377"
+    },
+    "654-20068-4002": {
+      "city": "Colombes",
+      "price": "1 690 €",
+      "rooms": "4 pièces",
+      "surface": "87.5 m²",
+      "url": "https://www.inli.fr/location-appartement-colombes-92700/654-20068-4002"
     },
     "PRV-212925": {
       "city": "Clichy",
@@ -463,6 +442,13 @@
       "surface": "74.53 m²",
       "url": "https://www.inli.fr/location-appartement-rueil-malmaison-92500/PRV-309884"
     },
+    "PRV-322401": {
+      "city": "Chatillon",
+      "price": "1 110 €",
+      "rooms": "2 pièces",
+      "surface": "41 m²",
+      "url": "https://www.inli.fr/location-appartement-chatillon-92320/PRV-322401"
+    },
     "PRV-328296": {
       "city": "Gennevilliers",
       "price": "1 539 €",
@@ -505,19 +491,19 @@
       "surface": "42.1 m²",
       "url": "https://www.inli.fr/location-appartement-colombes-92700/PRV-345823"
     },
+    "PRV-346224": {
+      "city": "Rueil Malmaison",
+      "price": "1 895 €",
+      "rooms": "5 pièces",
+      "surface": "94.9 m²",
+      "url": "https://www.inli.fr/location-appartement-rueil-malmaison-92500/PRV-346224"
+    },
     "PRV-346229": {
       "city": "Rueil Malmaison",
       "price": "1 424 €",
       "rooms": "3 pièces",
       "surface": "66.1 m²",
       "url": "https://www.inli.fr/location-appartement-rueil-malmaison-92500/PRV-346229"
-    },
-    "PRV-346269": {
-      "city": "Rueil Malmaison",
-      "price": "844 €",
-      "rooms": "2 pièces",
-      "surface": "39.1 m²",
-      "url": "https://www.inli.fr/location-appartement-rueil-malmaison-92500/PRV-346269"
     },
     "PRV-347161": {
       "city": "Sevres",
@@ -539,6 +525,13 @@
       "rooms": "4 pièces",
       "surface": "88.48 m²",
       "url": "https://www.inli.fr/location-appartement-colombes-92700/PRV-351826"
+    },
+    "PRV-354630": {
+      "city": "Courbevoie",
+      "price": "1 349 €",
+      "rooms": "2 pièces",
+      "surface": "45.9 m²",
+      "url": "https://www.inli.fr/location-appartement-courbevoie-92400/PRV-354630"
     },
     "PRV-384980": {
       "city": "Colombes",
@@ -567,13 +560,6 @@
       "rooms": "2 pièces",
       "surface": "41.5 m²",
       "url": "https://www.inli.fr/location-appartement-issy-les-moulineaux-92130/x3F-G413-1214L"
-    },
-    "x3F-G413-1231L": {
-      "city": "Issy Les Moulineaux",
-      "price": "1 582 €",
-      "rooms": "3 pièces",
-      "surface": "58.8 m²",
-      "url": "https://www.inli.fr/location-appartement-issy-les-moulineaux-92130/x3F-G413-1231L"
     },
     "x3F-G413-1235L": {
       "city": "Issy Les Moulineaux",
@@ -717,6 +703,20 @@
       "surface": "63.57 m²",
       "url": "https://www.inli.fr/location-appartement-bagnolet-93170/PRV-345930"
     },
+    "PRV-349784": {
+      "city": "Gagny",
+      "price": "1 030 €",
+      "rooms": "3 pièces",
+      "surface": "59.13 m²",
+      "url": "https://www.inli.fr/location-appartement-gagny-93220/PRV-349784"
+    },
+    "PRV-351475": {
+      "city": "Gagny",
+      "price": "1 022 €",
+      "rooms": "3 pièces",
+      "surface": "65.3 m²",
+      "url": "https://www.inli.fr/location-appartement-gagny-93220/PRV-351475"
+    },
     "PRV-355622": {
       "city": "Les Pavillons Sous Bois",
       "price": "1 095 €",
@@ -773,13 +773,6 @@
       "surface": "90.28 m²",
       "url": "https://www.inli.fr/location-appartement-le-pre-st-gervais-93310/x3F-0720-1114L"
     },
-    "x3F-0720-1122L": {
-      "city": "Le Pre St Gervais",
-      "price": "951 €",
-      "rooms": "2 pièces",
-      "surface": "44.72 m²",
-      "url": "https://www.inli.fr/location-appartement-le-pre-st-gervais-93310/x3F-0720-1122L"
-    },
     "x3F-0720-1142L": {
       "city": "Le Pre St Gervais",
       "price": "2 204 €",
@@ -831,12 +824,12 @@
       "surface": "68 m²",
       "url": "https://www.inli.fr/location-appartement-thiais-94320/441-4171-8287"
     },
-    "654-20081-10017": {
-      "city": "Villejuif",
-      "price": "936 €",
-      "rooms": "2 pièces",
-      "surface": "38 m²",
-      "url": "https://www.inli.fr/location-appartement-villejuif-94800/654-20081-10017"
+    "441-4171-8321": {
+      "city": "Thiais",
+      "price": "955 €",
+      "rooms": "3 pièces",
+      "surface": "54 m²",
+      "url": "https://www.inli.fr/location-appartement-thiais-94320/441-4171-8321"
     },
     "654-20082-3001": {
       "city": "Ivry Sur Seine",
@@ -1034,13 +1027,6 @@
       "surface": "61 m²",
       "url": "https://www.inli.fr/location-appartement-villejuif-94800/PRV-214007"
     },
-    "PRV-214241": {
-      "city": "Champigny Sur Marne",
-      "price": "1 115 €",
-      "rooms": "3 pièces",
-      "surface": "55 m²",
-      "url": "https://www.inli.fr/location-appartement-champigny-sur-marne-94500/PRV-214241"
-    },
     "PRV-215988": {
       "city": "Joinville Le Pont",
       "price": "1 224 €",
@@ -1118,6 +1104,13 @@
       "surface": "79.4 m²",
       "url": "https://www.inli.fr/location-appartement-ivry-sur-seine-94200/PRV-340871"
     },
+    "PRV-352411": {
+      "city": "Alfortville",
+      "price": "1 599 €",
+      "rooms": "3 pièces",
+      "surface": "70.57 m²",
+      "url": "https://www.inli.fr/location-appartement-alfortville-94140/PRV-352411"
+    },
     "PRV-379020": {
       "city": "Le Perreux Sur Marne",
       "price": "1 042 €",
@@ -1146,6 +1139,20 @@
       "surface": "47.4 m²",
       "url": "https://www.inli.fr/location-appartement-ivry-sur-seine-94200/PRV-387577"
     },
+    "PRV-387587": {
+      "city": "Ivry Sur Seine",
+      "price": "1 756 €",
+      "rooms": "4 pièces",
+      "surface": "83.4 m²",
+      "url": "https://www.inli.fr/location-appartement-ivry-sur-seine-94200/PRV-387587"
+    },
+    "PRV-387603": {
+      "city": "Ivry Sur Seine",
+      "price": "935 €",
+      "rooms": "Studio",
+      "surface": "36.9 m²",
+      "url": "https://www.inli.fr/location-appartement-ivry-sur-seine-94200/PRV-387603"
+    },
     "PRV-387729": {
       "city": "Ivry Sur Seine",
       "price": "1 711 €",
@@ -1173,6 +1180,13 @@
       "rooms": "4 pièces",
       "surface": "75.65 m²",
       "url": "https://www.inli.fr/location-appartement-l-hay-les-roses-94240/x3F-0521-1141L"
+    },
+    "x3F-0966-1145L": {
+      "city": "Thiais",
+      "price": "1 761 €",
+      "rooms": "5 pièces",
+      "surface": "112.45 m²",
+      "url": "https://www.inli.fr/location-appartement-thiais-94320/x3F-0966-1145L"
     }
   },
   "95": {
@@ -1196,13 +1210,6 @@
       "rooms": "2 pièces",
       "surface": "45.97 m²",
       "url": "https://www.inli.fr/location-appartement-sarcelles-95200/PRV-385384"
-    },
-    "PRV-385394": {
-      "city": "Sarcelles",
-      "price": "1 073 €",
-      "rooms": "3 pièces",
-      "surface": "63.66 m²",
-      "url": "https://www.inli.fr/location-appartement-sarcelles-95200/PRV-385394"
     }
   }
 }
